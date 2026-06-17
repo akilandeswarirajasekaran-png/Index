@@ -1,0 +1,4 @@
+for i in range[5]:
+      if(n[1]==0):
+       s=s+n[1]
+print(s)
